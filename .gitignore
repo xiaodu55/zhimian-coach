@@ -1,0 +1,44 @@
+# ---- 依赖与构建产物 ----
+node_modules/
+dist/
+bundle/
+*.zip
+*.exe
+
+# ---- 密钥（绝不入库）----
+.env
+.env.*
+!.env.example
+
+# ---- 本地产物 ----
+*.log
+.DS_Store
+Thumbs.db
+.tmp/
+tmp/
+out/
+data/local-*
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
+
+# ---- 本地归档与第三方素材（不入库）----
+.archive/
+skill/
+zhihu-cli-skill.zip
+.tmp-asr/
+
+# ---- 本地缓存与临时产物 ----
+.cache/
+.tmp-*/
+.tmp-*.json
+.tmp-*.pdf
+
+# 公网隧道本地目录
+.tunnel/
+
+# 录屏产物：webm 太大不入库，mp4 保留
+out/*.webm
+__pycache__/
+*.pyc
